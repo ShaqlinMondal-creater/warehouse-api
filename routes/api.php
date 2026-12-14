@@ -95,7 +95,7 @@ Route::middleware(['auth:sanctum', 'not.guest'])->group(function () {
     Route::post('bid-workspaces/{bidWorkspace}/import', [BidExtractController::class, 'import']);
     Route::get('bid-workspaces/{bidWorkspace}/analytics', [BidController::class, 'analytics']);
     Route::get('bids/{bid}', [BidController::class, 'show']);
-    Route::put('bids/{bid}', [BidController::class, 'update']);
+    Route::post('bids/{bid}', [BidController::class, 'update']);
     Route::patch('bids/{bid}', [BidController::class, 'update']);
     Route::delete('bids/{bid}', [BidController::class, 'destroy']);
 
